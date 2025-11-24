@@ -1,0 +1,28 @@
+/* Styles for CaptureReading component - modern, two-column layout */
+.capture-root{max-width:980px;margin:18px auto;padding:8px}
+.capture-grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+.capture-form .panel-title{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.capture-form .panel-title h2{margin:0;font-size:20px}
+.two-cols{display:flex;gap:12px}
+.field-error{color:#ef4444;font-size:0.875rem;margin-top:6px}
+.actions-row{display:flex;justify-content:flex-start}
+
+/* Preview card on the right */
+.preview-card{background:linear-gradient(180deg,#04106f,#03168a);color:#fff;padding:16px;border-radius:12px;box-shadow:0 10px 30px rgba(3,22,138,0.24)}
+.preview-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.preview-header h3{margin:0;font-size:16px}
+.preview-body{min-height:260px;display:flex;align-items:center;justify-content:center;border-radius:8px;overflow:hidden;background:rgba(255,255,255,0.03)}
+.preview-image{width:100%;height:260px;object-fit:cover;border-radius:8px}
+.preview-empty{display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,0.78);padding:24px}
+.preview-actions{margin-top:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.preview-thumb{width:56px;height:56px;object-fit:cover;border-radius:8px;border:2px solid rgba(255,255,255,0.06)}
+
+/* subtle focus styles for inputs inside this component */
+.capture-root .input{transition:box-shadow .15s ease,border-color .15s ease}
+.capture-root .input:focus{outline:none;box-shadow:0 8px 24px rgba(3,22,138,0.12);border-color:rgba(255,255,255,0.08)}
+
+/* Responsive: stack columns on small screens */
+@media (max-width:900px){
+  .capture-grid{grid-template-columns:1fr}
+  .preview-card{order:2}
+}

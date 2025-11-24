@@ -1,0 +1,23 @@
+/* Modern styles for All Readings view */
+.readings-panel{padding:18px;border-radius:10px;background:linear-gradient(180deg,#04106f,#03168a);color:#fff}
+.readings-controls{margin:12px 0}
+.readings-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.reading-card{background:rgba(255,255,255,0.04);padding:12px;border-radius:10px;display:flex;flex-direction:column;gap:8px;border:1px solid rgba(255,255,255,0.04)}
+.reading-top{display:flex;justify-content:space-between;align-items:flex-start}
+.reading-id{font-size:12px;color:rgba(255,255,255,0.6);font-weight:700}
+.reading-customer{font-size:16px;font-weight:800}
+.reading-meta{font-size:12px;color:rgba(255,255,255,0.6)}
+.reading-amount{text-align:right}
+.amount{font-size:18px;font-weight:900;color:#fff}
+.reading-status{margin-top:6px}
+.reading-body{font-size:13px;color:rgba(255,255,255,0.85)}
+.reading-actions{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.icon-btn{background:transparent;border:none;color:inherit;cursor:pointer}
+.action-btn.small{padding:6px 8px;border-radius:8px}
+.badge-paid{background:#064e3b;color:#d1fae5;padding:4px 8px;border-radius:9999px}
+.badge-pending{background:#7c2d00;color:#ffedd5;padding:4px 8px;border-radius:9999px}
+.badge-processing{background:#312e81;color:#e0e7ff;padding:4px 8px;border-radius:9999px}
+
+@media (max-width:640px){
+  .readings-grid{grid-template-columns:1fr}
+}

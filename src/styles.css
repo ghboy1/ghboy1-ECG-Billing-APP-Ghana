@@ -1,0 +1,110 @@
+/* Minimal styles so UI is usable without Tailwind. This keeps layout readable. */
+:root{--bg:#314161;--card:#fff;--muted:#6b7280;--text:#071127;--muted-strong:#263244;--figure-on-light:#071127;--figure-on-dark:#ffffff}
+html,body,#root{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+.app-root{display:flex;height:100vh;background:var(--bg);}
+.sidebar{width:240px;background:linear-gradient(180deg,#0b3b66,#074a84);color:#ffffff;padding:16px;box-sizing:border-box}
+.sidebar.closed{width:72px}
+.sidebar .brand{font-size:18px;margin:8px 0}
+.role-badge{display:inline-block;padding:6px 10px;border-radius:999px;font-size:12px;background:rgba(255,255,255,0.06);color:#fff}
+.role-collector{background:linear-gradient(90deg,#059669,#10b981);box-shadow:0 2px 8px rgba(16,185,129,0.12)}
+.role-municipal{background:linear-gradient(90deg,#0ea5e9,#0284c7);box-shadow:0 2px 8px rgba(2,132,199,0.12)}
+.role-regional{background:linear-gradient(90deg,#7c3aed,#6d28d9);box-shadow:0 2px 8px rgba(109,40,217,0.12)}
+.role-headquarters{background:linear-gradient(90deg,#374151,#111827);box-shadow:0 2px 8px rgba(17,24,39,0.12)}
+.menu-btn{background:none;border:none;color:inherit;cursor:pointer}
+.role-select-select{width:100%;padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.04);color:#fff;font-weight:600}
+.role-select-select:focus{outline:3px solid rgba(255,255,255,0.12);outline-offset:2px}
+
+/* Per-role select backgrounds to improve contrast between text and background */
+.role-select-select.role-collector{background:linear-gradient(90deg,#047857,#059669);color:#fff}
+.role-select-select.role-municipal{background:linear-gradient(90deg,#0369a1,#0ea5e9);color:#fff}
+.role-select-select.role-regional{background:linear-gradient(90deg,#5b21b6,#7c3aed);color:#fff}
+.role-select-select.role-headquarters{background:linear-gradient(90deg,#111827,#374151);color:#fff}
+
+/* Ensure options have readable color in some browsers */
+.role-select-select option{color:#000}
+.nav{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.nav button{display:flex;align-items:center;gap:8px;padding:10px;border-radius:8px;background:transparent;border:none;color:#fff;text-align:left;cursor:pointer}
+.nav button.active{background:rgba(255,255,255,0.06)}
+.nav button:focus{outline:3px solid rgba(99,102,241,0.6);outline-offset:2px}
+.main{flex:1;display:flex;flex-direction:column}
+.topbar{background:#fff;padding:18px;border-bottom:1px solid #eee}
+.topbar h2{margin:0;font-size:20px}
+.topbar .muted{color:var(--muted);margin:4px 0 0}
+.content{padding:24px;overflow:auto}
+.card{background:var(--card);padding:16px;border-radius:10px;display:flex;justify-content:space-between;align-items:center}
+.card .text-sm{color:var(--muted-strong)}
+.card .big{font-size:28px;font-weight:900;color:var(--figure-on-light);letter-spacing:-0.4px}
+.panel{background:#03168a;padding:18px;border-radius:10px;margin-top:16px}
+.panel-title{display:flex;align-items:center;gap:8px}
+.grid-3{display:flex;gap:12px;margin-top:12px}
+.stat-blue,.stat-green,.stat-red{flex:1;padding:12px;border-radius:8px}
+.stat-title{font-size:12px;color:var(--muted-strong)}
+.stat-value{font-size:22px;font-weight:900;color:var(--figure-on-light)}
+.card-panel{background:var(--card);padding:18px;border-radius:10px}
+.label{display:block;margin-bottom:6px;font-weight:600}
+.input{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd}
+.btn-primary,.btn-secondary,.btn-upload{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:8px;border:none;cursor:pointer}
+.btn-primary{background:#1d4ed8;color:#fff}
+.btn-secondary{background:#374151;color:#fff}
+.btn-upload{background:#059669;color:#fff;margin-top:12px}
+.thumb{width:160px;height:160px;object-fit:cover;border-radius:8px;border:1px solid #e6f4ea}
+.photo-ok{color:#059669;font-weight:700}
+.table-wrap{overflow:auto;margin-top:12px}
+.readings-table{width:100%;border-collapse:collapse}
+.readings-table th, .readings-table td{padding:10px;border-bottom:1px solid #eee;text-align:left}
+.mono{font-family:monospace}
+.badge-paid{background:#064e3b;color:#d1fae5;padding:4px 8px;border-radius:9999px}
+.badge-pending{background:#7c2d00;color:#ffedd5;padding:4px 8px;border-radius:9999px}
+.badge-processing{background:#312e81;color:#e0e7ff;padding:4px 8px;border-radius:9999px}
+.actions-col{display:flex;flex-direction:column;gap:6px}
+.action-btn{padding:6px 8px;border-radius:6px;border:none;background:#111827;color:#fff;cursor:pointer}
+.action-purple{background:#6d28d9}
+.action-green{background:#059669}
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;z-index:50}
+.modal{background:#fff;padding:16px;border-radius:12px;max-width:720px;width:90%}
+.modal.sm{max-width:420px}
+.modal-header{display:flex;justify-content:space-between;align-items:center}
+.video-wrap{background:#000;border-radius:8px;overflow:hidden;margin:12px 0}
+.video{width:100%;height:360px;object-fit:cover}
+.amount-box{background:#f3f4f6;padding:12px;border-radius:8px}
+.payment-list{display:flex;gap:8px;margin-top:8px}
+.pay-btn{padding:8px;border-radius:8px;border:1px solid #ddd;background:#fff;cursor:pointer}
+.pay-btn.selected{outline:2px solid #60a5fa}
+.hidden{display:none}
+
+/* Ghana cedi symbol helpers */
+.cedi-svg{color:#5b2b0a; /* deep cocoa for readability */
+  display:inline-block;vertical-align:middle}
+.cedi-svg summary-cedi{color:inherit}
+.cedi-svg-inline{color:#5b2b0a;margin-right:8px;vertical-align:middle}
+.summary-cedi{background:rgba(91,43,10,0.06);padding:6px;border-radius:8px}
+.summary-cedi-small{background:rgba(91,43,10,0.04);padding:6px;border-radius:6px}
+
+.overlay-close{font-size:14px;line-height:1;padding:2px 6px}
+
+/* small helpers */
+.space-y-6 > * + *{margin-top:1.5rem}
+
+/* Responsive styles for mobile/tablet */
+@media (max-width:768px){
+  .app-root{flex-direction:column}
+  .sidebar{width:100%;height:auto;padding:8px;border-bottom:1px solid rgba(0,0,0,0.1)}
+  .sidebar.closed{display:none}
+  .nav{flex-direction:row;gap:4px;overflow-x:auto}
+  .nav button{flex:1;font-size:12px}
+  .readings-table{font-size:12px}
+  .readings-table th, .readings-table td{padding:6px}
+  .card{flex-direction:column;align-items:flex-start}
+  .modal{width:95%}
+  .modal.sm{max-width:90%}
+}
+
+@media (max-width:480px){
+  .sidebar{padding:4px}
+  .nav button{padding:6px}
+  .card{padding:12px}
+  .panel{padding:12px}
+  .btn-primary, .btn-secondary, .btn-upload{padding:8px 12px;font-size:14px}
+  .topbar{padding:12px}
+  .topbar h2{font-size:18px}
+}

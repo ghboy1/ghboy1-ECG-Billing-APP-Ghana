@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECG Billing - Development</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Inline debug removed: was used during troubleshooting and is safe to delete now -->
+    <script type="module">
+      // Dynamic bootstrapper: import the main module and surface any errors to the page.
+      (async function(){
+        try {
+          await import('/src/main.jsx');
+        } catch (err) {
+          console.error('Error importing /src/main.jsx', err);
+          try {
+            const o = document.createElement('div');
+            o.id = 'module-error-overlay';
+            o.style.position = 'fixed';
+            o.style.left = '12px';
+            o.style.bottom = '12px';
+            o.style.zIndex = '99999';
+            o.style.background = 'rgba(128,0,0,0.95)';
+            o.style.color = '#fff';
+            o.style.padding = '10px 14px';
+            o.style.borderRadius = '8px';
+            o.style.fontFamily = 'system-ui, sans-serif';
+            o.style.fontSize = '13px';
+            o.style.maxWidth = 'min(80vw,600px)';
+            o.style.whiteSpace = 'pre-wrap';
+            // build content with close button
+            const closeBtn = document.createElement('button');
+            closeBtn.innerText = '✕';
+            closeBtn.style.float = 'right';
+            closeBtn.style.marginLeft = '8px';
+            closeBtn.style.background = 'transparent';
+            closeBtn.style.border = 'none';
+            closeBtn.style.color = '#fff';
+            closeBtn.style.cursor = 'pointer';
+            closeBtn.onclick = () => o.remove();
+            o.appendChild(closeBtn);
+            const txt = document.createElement('div');
+            txt.style.whiteSpace = 'pre-wrap';
+            txt.innerText = 'Module load error:\n' + (err && (err.message || String(err)));
+            o.appendChild(txt);
+            document.body.appendChild(o);
+          } catch (e) {
+            console.error('Failed to render module error overlay', e);
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>

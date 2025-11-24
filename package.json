@@ -1,0 +1,27 @@
+{
+  "name": "ecg-billing-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "build": "vite build",
+    "preview": "vite preview --port 5174 --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.259.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.22.20",
+    "@babel/preset-react": "^7.22.5",
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/react": "^14.0.0",
+    "@vitest/coverage-v8": "^4.0.13",
+    "vite": "^5.0.0",
+    "vitest": "^4.0.13"
+  }
+}
