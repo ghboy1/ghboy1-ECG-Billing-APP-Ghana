@@ -255,3 +255,5 @@ For questions or issues, reach out to the ECG Billing System team.
 
 **Last Updated:** November 24, 2025
 **Version:** 0.2.0 (Refactored & Production-Ready)
+#   E C G - - b i l l i n g - A p p - G H A N A  
+ 
